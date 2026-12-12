@@ -1,0 +1,26 @@
+{
+  "name": "contextdiet-x402",
+  "version": "1.0.0",
+  "description": "Zero-dependency JSON columnar compressor, RAG/log deduplicator, and HTML-to-Markdown/BM25 distiller via x402 Base USDC & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "contextdiet-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "context-compression",
+    "token-reduction",
+    "rag",
+    "markdown",
+    "json-compression",
+    "mcp",
+    "x402",
+    "usdc",
+    "ai-agent"
+  ],
+  "license": "MIT"
+}

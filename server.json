@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/contextdiet-x402",
+  "description": "Cut 60-90% of JSON, RAG log, and HTML token bloat via x402 Base USDC & MCP.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/contextdiet-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://diet.psyverse.fun/mcp"
+    }
+  ]
+}
