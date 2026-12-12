@@ -80,6 +80,25 @@ export function buildPaymentRequiredBody({
               type: "object",
               properties: {
                 method: { type: "string", const: method },
+                ...(method === "GET"
+                  ? {
+                      queryParams: {
+                        type: "object",
+                        properties: {
+                          url: { type: "string" },
+                          mode: { type: "string" },
+                        },
+                      },
+                    }
+                  : {
+                      bodyParams: {
+                        type: "object",
+                        properties: {
+                          data: { type: "object" },
+                          text: { type: "string" },
+                        },
+                      },
+                    }),
               },
               required: ["method"],
             },
@@ -89,8 +108,10 @@ export function buildPaymentRequiredBody({
                 type: { type: "string", const: "json" },
                 example: { type: "object" },
               },
+              required: ["type"],
             },
           },
+          required: ["input", "output"],
         },
       },
     },

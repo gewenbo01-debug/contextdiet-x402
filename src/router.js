@@ -114,8 +114,9 @@ async function handlePaidX402Route({
 
   if (!paymentPayload) {
     const body = buildPaymentRequiredBody({ amountAtomic, resourceUrl, description, bazaarMeta });
+    const encoded = encodeBase64Json(body);
     return sendJson(req, res, 402, body, {
-      "PAYMENT-REQUIRED": buildCompactPaymentHeader({ amountAtomic, resourceUrl, description }),
+      "PAYMENT-REQUIRED": encoded.length <= 8192 ? encoded : buildCompactPaymentHeader({ amountAtomic, resourceUrl, description }),
     });
   }
 
@@ -142,8 +143,9 @@ async function handlePaidX402Route({
       ...buildPaymentRequiredBody({ amountAtomic, resourceUrl, description, bazaarMeta }),
       verificationFailedReason: settled.reason,
     };
+    const encoded = encodeBase64Json(body);
     return sendJson(req, res, 402, body, {
-      "PAYMENT-REQUIRED": buildCompactPaymentHeader({ amountAtomic, resourceUrl, description }),
+      "PAYMENT-REQUIRED": encoded.length <= 8192 ? encoded : buildCompactPaymentHeader({ amountAtomic, resourceUrl, description }),
     });
   }
 
