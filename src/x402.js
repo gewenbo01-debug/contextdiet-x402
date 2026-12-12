@@ -91,7 +91,7 @@ export function buildPaymentRequiredBody({
                       },
                     }
                   : {
-                      bodyParams: {
+                      body: {
                         type: "object",
                         properties: {
                           data: { type: "object" },
