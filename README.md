@@ -1,4 +1,6 @@
 # ContextDiet x402 · Semantic Context Compressor & Web Distiller
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-contextdiet-x402-6bfe8a58/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-contextdiet-x402-6bfe8a58)
+
 
 [![MCP Connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/contextdiet-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/contextdiet-x402)
 
